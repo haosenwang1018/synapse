@@ -151,7 +151,7 @@ class ReplicationAgent(_AgentBase):
 
         Currently, HTTP, HTTPS and UNIX schemes are supported in uri.
 
-        This is copied from twisted.web.client.Agent, except:
+        This is copied from twisted.web.client.Agent, except Exception:
 
         * It uses a different pool key (combining the scheme with either host & port or
           socket path).

@@ -81,7 +81,7 @@ def _get_true_return_type(signature: CallableType) -> mypy.types.Type:
 def cached_function_method_signature(ctx: MethodSigContext) -> CallableType:
     """Fixes the `CachedFunction.__call__` signature to be correct.
 
-    It already has *almost* the correct signature, except:
+    It already has *almost* the correct signature, except Exception:
 
         1. the `self` argument needs to be marked as "bound";
         2. any `cache_context` argument should be removed;

@@ -261,7 +261,7 @@ class _EventInternalMetadata:
     def is_soft_failed(self) -> bool:
         """Whether the event has been soft failed.
 
-        Soft failed events should be handled as usual, except:
+        Soft failed events should be handled as usual, except Exception:
             1. They should not go down sync or event streams, or generally
                sent to clients.
             2. They should not be added to the forward extremities (and
